@@ -1,0 +1,7 @@
+../Core/Src/sumo_logic.c:31:20:TOF_IsValid	16	static
+../Core/Src/sumo_logic.c:36:20:IR_ReadPin	16	static
+../Core/Src/sumo_logic.c:43:6:IR_ReadSensors	24	static
+../Core/Src/sumo_logic.c:89:18:IR_ComputeEvadeDirection	16	static
+../Core/Src/sumo_logic.c:122:6:Sumo_ComputeTracking	24	static
+../Core/Src/sumo_logic.c:188:12:Sumo_UpdateFSM	24	static
+../Core/Src/sumo_logic.c:222:6:Sumo_GetMotorPWM	32	static

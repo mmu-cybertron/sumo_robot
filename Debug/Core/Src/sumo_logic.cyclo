@@ -1,0 +1,7 @@
+../Core/Src/sumo_logic.c:31:20:TOF_IsValid	3
+../Core/Src/sumo_logic.c:36:20:IR_ReadPin	1
+../Core/Src/sumo_logic.c:43:6:IR_ReadSensors	18
+../Core/Src/sumo_logic.c:89:18:IR_ComputeEvadeDirection	61
+../Core/Src/sumo_logic.c:122:6:Sumo_ComputeTracking	29
+../Core/Src/sumo_logic.c:188:12:Sumo_UpdateFSM	5
+../Core/Src/sumo_logic.c:222:6:Sumo_GetMotorPWM	16

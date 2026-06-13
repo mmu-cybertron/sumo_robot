@@ -1,0 +1,16 @@
+../Core/Src/vl53l1_platform.c:55:8:VL53L1_RdByte	2
+../Core/Src/vl53l1_platform.c:62:8:VL53L1_RdWord	2
+../Core/Src/vl53l1_platform.c:71:8:VL53L1_RdDWord	2
+../Core/Src/vl53l1_platform.c:80:8:VL53L1_ReadMulti	2
+../Core/Src/vl53l1_platform.c:87:8:VL53L1_WrByte	2
+../Core/Src/vl53l1_platform.c:94:8:VL53L1_WrWord	2
+../Core/Src/vl53l1_platform.c:102:8:VL53L1_WrDWord	2
+../Core/Src/vl53l1_platform.c:110:8:VL53L1_WriteMulti	2
+../Core/Src/vl53l1_platform.c:118:8:VL53L1_WaitMs	1
+../Core/Src/vl53l1_platform.c:131:9:VL53L1__Xshut	3
+../Core/Src/vl53l1_platform.c:200:9:VL53L1__GetDistance	8
+../Core/Src/vl53l1_platform.c:239:9:VL53L1__SetTimingBudget	1
+../Core/Src/vl53l1_platform.c:255:9:VL53L1__SetDistanceMode	1
+../Core/Src/vl53l1_platform.c:273:9:VL53L1__InitAll	1
+../Core/Src/vl53l1_platform.c:320:11:VL53L1__ReadOne	4
+../Core/Src/vl53l1_platform.c:344:9:VL53L1__ReadAll	1
